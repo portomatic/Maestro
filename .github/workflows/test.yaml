@@ -43,7 +43,7 @@ jobs:
 
   ios-driver-lib-test:
     name: MaestroDriverLib Unit Tests
-    runs-on: macos-latest
+    runs-on: macarm-xcode-27
     timeout-minutes: 10
 
     steps:
@@ -56,7 +56,7 @@ jobs:
 
   ios-xctest-runner-test:
     name: iOS XCTest Runner Unit Tests
-    runs-on: macos-latest
+    runs-on: macarm-xcode-27
     timeout-minutes: 15
 
     steps:
